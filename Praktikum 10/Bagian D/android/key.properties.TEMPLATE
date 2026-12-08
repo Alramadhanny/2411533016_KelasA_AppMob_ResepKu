@@ -1,0 +1,18 @@
+# TEMPLATE — salin file ini menjadi android/key.properties
+# JANGAN commit file aslinya. JANGAN isi password asli di file ini.
+# Isi password dari keytool di file android/key.properties yang sebenarnya,
+# lalu pastikan .gitignore berisi dua baris di bawah.
+
+storePassword=<password dari keytool>
+keyPassword=<password dari keytool>
+keyAlias=upload
+
+# Pilih SATU baris storeFile sesuai sistemmu, hapus yang lain.
+# Windows (tulis path dengan garis miring biasa):
+storeFile=C:/Users/nama/upload-keystore.jks
+# macOS / Linux:
+# storeFile=/home/nama/upload-keystore.jks
+
+# --- Tambahkan dua baris ini ke file .gitignore di root project ---
+# android/key.properties
+# *.jks

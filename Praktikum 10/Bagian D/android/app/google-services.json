@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "853140920447",
+    "project_id": "resepku-2411533016",
+    "storage_bucket": "resepku-2411533016.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:853140920447:android:2939adaa65e2168c5e874a",
+        "android_client_info": {
+          "package_name": "com.example.prak6"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2ZFR-pXMVeKkEEA5-GD3WKA6sflUqYXY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
